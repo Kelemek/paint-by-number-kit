@@ -3,5 +3,5 @@ opencv-python-headless==5.0.0.93
 pillow==13.0.0
 pypdf==6.21.0
 reportlab==5.1.0
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 scipy==1.18.1
